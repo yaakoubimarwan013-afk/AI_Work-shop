@@ -1,1 +1,3 @@
-# AI_Work-shop
+permissions:
+  contents: write
+  pull-requests: write
